@@ -1,0 +1,399 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #dcd7d1;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 15px;
+    background-image: url("images/camo.jpg");
+    background-size: cover;
+    background-position: center;
+
+      
+}
+
+.navbar a {
+    background-color: orange;
+    padding: 10px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    opacity: 100%;
+}
+
+.navbar a:hover {
+    background-color: rgb(4, 2, 0);
+    transform: scale(1.05); 
+}
+
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.banner-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block; 
+    padding-top: 20px;
+}
+
+
+.logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 650px;
+    height: 650px;
+    align-items: center;
+}
+
+
+.content {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: block;
+    width: 280px;
+    background: rgb(248, 138, 4);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    background-color: rgb(4, 2, 0);
+    transform: scale(1.05);
+    text-decoration: none;
+    color: white;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit:fill;
+}
+
+.card h3 {
+    margin: px 0;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+a {
+  color: #000;
+  text-decoration: underline;
+  font-weight: 300;
+}
+
+a:hover {
+  font-weight: 700;
+  opacity: 0.7;
+}
+.page {
+  width: 90%;
+  max-width: 1391px;
+  min-height: 2449px;
+  margin: 0 auto;
+  padding: 40px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #dcd7d1;
+  color: rgb(6, 6, 6);
+}
+
+
+.navbar {
+  background-image: url("images/camo.jpg");
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #9dbb8f;
+}
+
+
+.title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap; 
+}
+
+
+.card {
+  background: orange;
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h2 {
+  margin: 15px 0;
+}
+
+
+details {
+  background: #3a4a36;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+summary {
+  padding: 10px;
+  cursor: pointer;
+  background: #f4f5f4;
+  list-style: none;
+}
+
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+
+.info {
+  padding: 15px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.info p {
+  margin: 6px 0;
+}
+.title {
+  text-align: center;
+  margin-top: 40px;
+}
+.page {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+
+.page h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.page h2 {
+  margin-top: 20px;
+  border-left: 5px solid #3f523a;
+  padding-left: 10px;
+}
+
+.page h3 {
+  margin-top: 25px;
+  color: #2e3b2c;
+}
+
+
+.page h4 {
+  background: #3f523a;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+
+.page p {
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+.steps {
+  background: #eef3ee;
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+
+.page ul {
+  padding-left: 20px;
+}
+
+.page ul li {
+  margin: 6px 0;
+}
+
+
+.page a {
+  color: #2e5c3a;
+  font-weight: 500;
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
+.page {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+
+  /* KEY FIX */
+  height: auto;
+  min-height: unset;
+}
+
+
+.about-page .title {
+  text-align: center;
+  margin-top: 40px;
+}
+
+
+.about-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.about-hero img {
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+
+.about-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 30px;
+}
+
+.about-gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.about-box {
+  background: white;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+
+.footer {
+  background-image: url("images/camo.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px; /* smaller gap */
+  color: white;
+}
+
+.footer p {
+  margin: 0;
+}
+.page-break {
+  height: 40px;
+  border-top: 2px solid #ccc;
+  margin-top: 40px;
+}
+/* =========================
+   PAGE LAYOUT FIX
+========================= */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* lets content grow naturally */
+.content, .page, .card-container {
+  flex: 1;
+}
+
+/* FOOTER ALWAYS AT BOTTOM */
+.footer {
+  margin-top: auto;
+  background-image: url("images/camo.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 15px;
+  color: white;
+}
